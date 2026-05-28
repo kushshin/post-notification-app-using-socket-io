@@ -2,7 +2,7 @@ import { Server } from "socket.io";
 import cors from 'cors';
 const io = new Server({
   cors:{
-    origin:"http://localhost:5173"
+    origin:"https://post-notification-app-using-socket.vercel.app"
   }
 })
 
